@@ -38,8 +38,6 @@
     .label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#8a918b;font-weight:800;margin:14px 0 5px}
     .address{font-size:13px;margin:0;color:#38443d}
     .address.cn{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;color:#58625b;margin-top:4px}
-    .copy-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-    .copy{border:1px solid #dce4dd;background:#f7faf7;color:var(--green);border-radius:30px;padding:7px 11px;font-size:11px;font-weight:700;cursor:pointer}
     .dishes{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
     .dish{background:#f5f2e9;color:#59624f;border-radius:7px;padding:6px 9px;font-size:12px}
     .small-note{font-size:11px;color:#879087;margin-top:9px}
@@ -70,7 +68,7 @@
     </nav>
     <section class="intro">
       <h2>Where to eat</h2>
-      <p>Five different cuisines, all in one handy list. Tap a button to copy an address for your taxi or map app.</p>
+      <p>Five different cuisines, all in one handy list. Find the restaurant details and addresses below.</p>
     </section>
 
     <article class="restaurant" id="huimin">
@@ -84,7 +82,6 @@
         <h3>Huimin Restaurant</h3><div class="cn-name">回民饭店</div>
         <div class="label">Address in English</div><p class="address">No. 325 Zhongshan 6th Road, Yuexiu District, Guangzhou</p>
         <div class="label">中文地址</div><p class="address cn">广州市越秀区中山六路325号（近西门口地铁站）</p>
-        <div class="copy-row"><button class="copy" data-copy="No. 325 Zhongshan 6th Road, Yuexiu District, Guangzhou">Copy English address</button><button class="copy" data-copy="广州市越秀区中山六路325号（近西门口地铁站）">复制中文地址</button></div>
         <div class="label">Recommended dishes</div><div class="dishes"><span class="dish">Halal dim sum</span><span class="dish">Beef balls</span><span class="dish">Lamb buns</span><span class="dish">Steamed beef</span></div>
       </div>
     </article>
@@ -98,7 +95,6 @@
         <div class="type">Xinjiang Cuisine</div><h3>Xinyue Restaurant</h3><div class="cn-name">新粤新疆菜（佳兆业广场店）</div>
         <div class="label">Address in English</div><p class="address">Shop 301, 3F, Kaisa Plaza, No. 191 Tiyu West Road, Tianhe District, Guangzhou</p>
         <div class="label">中文地址</div><p class="address cn">广州市天河区体育西路191号佳兆业广场3层301号铺</p>
-        <div class="copy-row"><button class="copy" data-copy="Shop 301, 3F, Kaisa Plaza, No. 191 Tiyu West Road, Tianhe District, Guangzhou">Copy English address</button><button class="copy" data-copy="广州市天河区体育西路191号佳兆业广场3层301号铺">复制中文地址</button></div>
         <div class="label">Recommended dishes</div><div class="dishes"><span class="dish">Pilaf</span><span class="dish">Juicy lamb skewers</span><span class="dish">Roasted lamb</span><span class="dish">Baked buns</span></div>
         <div class="small-note">Free live show is advertised from 7:00 PM — please check with the restaurant before visiting.</div>
       </div>
@@ -113,7 +109,6 @@
         <div class="type">Levantine & Lebanese Cuisine</div><h3>Otantik Restaurant</h3><div class="cn-name">Otantik 欧坦餐厅（广州荔湾店）</div>
         <div class="label">Address in English</div><p class="address">B2 Building, Yuexiu Fortune Mansion, No. 149 Xiwan Road, Liwan District, Guangzhou. Shops 119–120 (1F) and 206–207 (2F).</p>
         <div class="label">中文地址</div><p class="address cn">广州市荔湾区西湾路149号越秀财富公馆B2栋一楼119–120号、二楼206–207号</p>
-        <div class="copy-row"><button class="copy" data-copy="B2 Building, Yuexiu Fortune Mansion, No. 149 Xiwan Road, Liwan District, Guangzhou. Shops 119-120 (1F) and 206-207 (2F).">Copy English address</button><button class="copy" data-copy="广州市荔湾区西湾路149号越秀财富公馆B2栋一楼119–120号、二楼206–207号">复制中文地址</button></div>
         <div class="label">Recommended dishes</div><div class="dishes"><span class="dish">Hummus with meat</span><span class="dish">Grilled beef</span><span class="dish">Traditional mezze</span></div>
       </div>
     </article>
@@ -127,7 +122,6 @@
         <div class="type">Turkish Cuisine</div><h3>Sultan Restaurant</h3><div class="cn-name">苏坦土耳其烧烤餐厅（白云宾馆店）</div>
         <div class="label">Address in English</div><p class="address">1F, Baiyun Hotel, No. 367 Huanshi East Road, Yuexiu District, Guangzhou</p>
         <div class="label">中文地址</div><p class="address cn">广州市越秀区环市东路367号白云宾馆一层</p>
-        <div class="copy-row"><button class="copy" data-copy="1F, Baiyun Hotel, No. 367 Huanshi East Road, Yuexiu District, Guangzhou">Copy English address</button><button class="copy" data-copy="广州市越秀区环市东路367号白云宾馆一层">复制中文地址</button></div>
         <div class="label">Recommended dishes</div><div class="dishes"><span class="dish">Turkish mixed grill</span><span class="dish">Lamb kebabs</span><span class="dish">Turkish pide</span></div>
       </div>
     </article>
@@ -141,7 +135,6 @@
         <div class="type">Yemeni Cuisine</div><h3>Hadramout Restaurant</h3><div class="cn-name">清真弘汇西餐厅（怡东大厦店）</div>
         <div class="label">Address in English</div><p class="address">2F, Yidong Building, No. 301 Huanshi Middle Road, Yuexiu District, Guangzhou (near Xiaobei Metro Station)</p>
         <div class="label">中文地址</div><p class="address cn">广州市越秀区环市中路301号怡东大厦2层（小北地铁站D口旁）</p>
-        <div class="copy-row"><button class="copy" data-copy="2F, Yidong Building, No. 301 Huanshi Middle Road, Yuexiu District, Guangzhou (near Xiaobei Metro Station)">Copy English address</button><button class="copy" data-copy="广州市越秀区环市中路301号怡东大厦2层（小北地铁站D口旁）">复制中文地址</button></div>
         <div class="label">Recommended dishes</div><div class="dishes"><span class="dish">Mandi rice</span><span class="dish">Roasted meat</span><span class="dish">Yemeni bread</span></div>
       </div>
     </article>
@@ -158,22 +151,5 @@
   </section>
   <footer><strong>GUANGZHOU EXPLORER</strong><br>Find your China moment.</footer>
 
-  <script>
-    document.querySelectorAll('[data-copy]').forEach(button => {
-      button.addEventListener('click', async () => {
-        const original = button.textContent;
-        try {
-          await navigator.clipboard.writeText(button.dataset.copy);
-          button.textContent = 'Copied ✓';
-        } catch (e) {
-          const field = document.createElement('textarea');
-          field.value = button.dataset.copy;
-          document.body.appendChild(field); field.select(); document.execCommand('copy'); field.remove();
-          button.textContent = 'Copied ✓';
-        }
-        setTimeout(() => button.textContent = original, 1600);
-      });
-    });
-  </script>
 </body>
 </html>
